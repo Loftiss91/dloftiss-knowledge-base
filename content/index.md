@@ -12,6 +12,6 @@ I chose computer gaming as my topic because it has been something that I have en
 - [[launchers-libraries/index|Launchers & Libraries]]
 - [[games/index|Games]]
 ### About & References
-* **[[about|About]]
-* **[[references|References]]
+* [[about|About]]
+* [[references|References]]
 
