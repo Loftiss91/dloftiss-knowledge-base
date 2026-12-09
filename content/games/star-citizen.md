@@ -9,7 +9,7 @@ Unlike traditional games that rely almost entirely on the GPU, Star Citizen is h
 ## Peripherals 
 While playable with a standard mouse and keyboard, precision flight and dogfighting benefit heavily from dedicated flight hardware like flight sticks. I personally prefer the mouse and keyboard.
 ## Launcher
-**RSI Launcher:** Star Citizen uses its own standalone client rather than Steam or Epic Games (see **[[launchers-and-libraries/index|Launchers & Libraries]]**). 
+**RSI Launcher:** Star Citizen uses its own standalone client rather than Steam or Epic Games (see **[[launchers-libraries/index|Launchers & Libraries]]**). 
 ## World Scale and Immersion
 There are currently three star systems, each with their own planets, moons, space stations, and life. You can fly from one star system to another, fly straight through a planets atmosphere down to the surface and land. You can traverse that planet or moon on foot or ground vehicle and explore. The zero loading screens is what really adds to the immersion of the game. Every item in the game is physicalized. The persistent universe is similar to [[gray-zone-warfare|Gray Zone Warfare]], Star Citizen is a lot larger in size though. When you log back into the game on Star Citizen you will wake up wherever you left off. If you went to sleep and logged out on your ship in deep space, you will wake up in the bed on your ship in deep space. If you logged out at a random space station, you will wake up in a bed of the Hab on that space station. If you die, your body along with all of your gear will remain in the universe until that body is looted. 
 ## Vehicles
