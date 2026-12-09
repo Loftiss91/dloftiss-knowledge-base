@@ -17,5 +17,5 @@ There are hundreds of flyable ships and ground vehicles. There are size classes,
 ## Sci-fi
 Star Citizen shares a few similarities with one of my all-time favorite games, [[destiny|Destiny]]. The main similarity being the sci-fi worlds, but the co-op multiplayer is what I love about both games. Star Citizen encourages players to team up to take on missions and defeat bosses. In Destiny there are dungeons and raids that require teamwork and co-op gameplay. I have experienced massive ship battles against AI enemies that would be impossible solo, but with a group they are extremely fun and challenging. These encounters remind me of Destiny and how awesome that game was.
 ## Related Games
-* **[[escape-from-tarkov|Escape from Tarkov]]** — Shares similar high-stakes loot persistence and heavy CPU/RAM hardware demands. 
-* **[[gray-zone-warfare|Gray Zone Warfare]]** — Another tactical title requiring strict hardware optimization and shader management.
+* **[[escape-from-tarkov|Escape from Tarkov]]** - Shares similar high-stakes loot persistence and heavy CPU/RAM hardware demands. 
+* **[[gray-zone-warfare|Gray Zone Warfare]]** - Another tactical title requiring strict hardware optimization and shader management.
