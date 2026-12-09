@@ -11,3 +11,5 @@ A **mouse and keyboard** is the standard input setup for PC gaming, giving you f
 ## Mechanical Keyboards
 * **Key Switches:** Mechanical switches register keystrokes faster and more reliably than standard membrane keyboards.
 * **Connection:** Wired or low-latency 2.4GHz wireless dongles prevent input delay compared to standard Bluetooth.
+#### Recommendations
+I personally recommend Logitech for both mouse and keyboard, I have had great experiences using both. They are also highly affordable with many different options available.
