@@ -14,4 +14,4 @@ Escape from Tarkov heavily taxes CPU single-core speeds and system RAM. The amou
 ## Peripherals
 Audio is the biggest advantage when it comes to Escape from Tarkov. If there is one peripheral to spend more money on it would be a good quality headset and maybe even some software!
 ## Launcher
-* **Standalone Client:** Tarkov runs through the Battlestate Games Launcher rather than Steam (see **[[launchers-and-libraries/index|Launchers & Libraries]]**).
+* **Standalone Client:** Tarkov runs through the Battlestate Games Launcher rather than Steam (see **[[launchers-libraries/index|Launchers & Libraries]]**).
