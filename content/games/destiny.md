@@ -11,7 +11,7 @@ The weapon and armor possibilities in Destiny was incredible, where every perk o
 ## Launcher
 Destiny is now on Steam, years ago it was on the Battle.net launcher.
 ## Peripherals
-In a game like Destiny a player is going to benefit from great [[Ping, Latency & Packet Loss|Internet]] speeds, including latency. So a good quality modem and router should be sought after. Another big improvement in my opinion is a high refresh rate gaming monitor that also has a quick response time! Mice and keyboard is going to be personal preference but going with something higher end will give the player the edge in the competitive scene!
+In a game like Destiny a player is going to benefit from great [[internet/index|Internet]] speeds, including latency. So a good quality modem and router should be sought after. Another big improvement in my opinion is a high refresh rate gaming monitor that also has a quick response time! Mice and keyboard is going to be personal preference but going with something higher end will give the player the edge in the competitive scene!
 
 
 

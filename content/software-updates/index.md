@@ -8,5 +8,5 @@ This section covers the essential background apps and drivers needed to keep PC 
 * **[[gpu-drivers|GPU Drivers]]**
 * **[[discord|Discord]]**
 ## Related Sections
-* **[[pc-hardware-and-os/index|PC Hardware & OS]]**
+* **[[pc-hardware-os/index|PC Hardware & OS]]**
 * **[[games/index|Games]]**
